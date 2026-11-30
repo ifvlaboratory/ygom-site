@@ -1,10 +1,10 @@
 import json
 
 config = {
-    "versionname" : "3.13.8",
-    "update_time" : "2026年9月",
+    "versionname" : "3.14.0",
+    "update_time" : "2026年11月",
     "download_link" : [
-        "https://files.ygom.top/files/YGOMobile_3.13.8.Apk"
+        "https://files.ygom.top/files/YGOMobile_3.14.0.Apk"
     ],
 	"pre_release_code" : {}
 }
