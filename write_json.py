@@ -6,6 +6,12 @@ config = {
     "download_link" : [
         "https://files.ygom.top/files/YGOMobile_3.14.0fix2.Apk"
     ],
+    # 增量升级包（可选）：每条是 YGOMobile_<旧版本>_to_<本版本>.ymp 的完整地址。
+    # 客户端按文件名里的旧版本与手机当前 versionName 比对，一致才走增量，否则下完整包；
+    # 提供了哪几个历史版本的 ymp 就列几条，例如：
+    #     "https://files.ygom.top/files/YGOMobile_3.14.0fix1_to_3.14.0fix2.ymp",
+    #     "https://files.ygom.top/files/YGOMobile_3.14.0_to_3.14.0fix2.ymp",
+    "ymp_link" : [],
 	"pre_release_code" : {}
 }
 
